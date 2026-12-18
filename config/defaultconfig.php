@@ -13,7 +13,7 @@
  *
  */
 
-$plugin_cf['jquery']['version_core']="4.0.0";
+$plugin_cf['jquery']['version_core']="4.1.0";
 $plugin_cf['jquery']['version_ui']="1.14.2";
 $plugin_cf['jquery']['version_migrate']="jquery-migrate-4.0.2.min.js";
 $plugin_cf['jquery']['load_migrate']="";
