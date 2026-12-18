@@ -3,8 +3,8 @@
 /**
  * jQuery for CMSimple
  *
- * Version:    1.6.9
- * Build:      20260030501
+ * Version:    1.6.10
+ * Build:      2026121801
  * Copyright:  Holger Irmler
  * Email:      CMSimple@HolgerIrmler.de
  * Website:    http://CMSimple.HolgerIrmler.de
