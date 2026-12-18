@@ -81,8 +81,8 @@ if(XH_wantsPluginAdministration('jquery')) {
     }
 
     $jqPluginName = 'jQuery for CMSimple_XH';
-    $jqPluginVersion = '1.6.9';
-    $jqPluginDate = '2026-03-05';
+    $jqPluginVersion = '1.6.10';
+    $jqPluginDate = '2026-12-18';
     $jqCopyright = '2024';
     $jqCmsVersionArray = array('1.7.0', 'and higher');
     $jqPhpVersion = '7.4';
